@@ -40,8 +40,6 @@ I'm a software developer dedicated to building scalable, efficient web applicati
 ## 📊 GitHub Statistics
 
 <div align="center">
-  
-![GitHub Stats](https://github-readme-activity-graph.vercel.app/graph?username=Aryanbhatti777&bg_color=ffffff&color=333333&line=6a34fb&point=6a34fb&area=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Aryanbhatti777&theme=radical&hide_border=false)
 
