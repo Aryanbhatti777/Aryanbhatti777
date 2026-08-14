@@ -45,7 +45,7 @@ I'm a software developer dedicated to building scalable, efficient web applicati
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Aryanbhatti777&theme=radical&hide_border=false)
 
-[![Top Languages](https://github-readme-stats-git-main-nwadkars-projects.vercel.app/api/top-langs/?username=Aryanbhatti777&theme=radical&layout=compact)](https://github.com/Aryanbhatti777)
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aryanbhatti777&bg_color=ffffff&color=333333&line=6a34fb&point=6a34fb&area=true)
 
 </div>
 
