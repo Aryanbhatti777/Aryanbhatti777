@@ -41,11 +41,11 @@ I'm a software developer dedicated to building scalable, efficient web applicati
 
 <div align="center">
   
-![Aryan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryanbhatti777&theme=radical&hide_border=false&include_all_commits=false&count_private=true)
+![GitHub Stats](https://github-readme-activity-graph.vercel.app/graph?username=Aryanbhatti777&bg_color=ffffff&color=333333&line=6a34fb&point=6a34fb&area=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Aryanbhatti777&theme=radical&hide_border=false)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryanbhatti777&theme=radical&hide_border=false&layout=compact)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryanbhatti777&theme=radical&layout=donut-vertical)](https://github.com/Aryanbhatti777)
 
 </div>
 
